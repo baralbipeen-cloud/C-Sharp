@@ -1,0 +1,15 @@
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.exe
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.deps.json
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.runtimeconfig.json
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.dll
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.pdb
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.AssemblyInfoInputs.cache
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.AssemblyInfo.cs
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.sourcelink.json
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.dll
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\obj\Debug\net10.0\refint\ClassObjectMethods.dll
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.pdb
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.genruntimeconfig.cache
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week4\ClassObjectMethods\obj\Debug\net10.0\ref\ClassObjectMethods.dll
