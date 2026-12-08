@@ -1,0 +1,15 @@
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.exe
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.deps.json
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.runtimeconfig.json
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.dll
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.pdb
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.AssemblyInfoInputs.cache
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.AssemblyInfo.cs
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.sourcelink.json
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.dll
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\obj\Debug\net10.0\refint\OOPPrinciples.dll
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.pdb
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.genruntimeconfig.cache
+C:\Users\LENOVO\OneDrive\Desktop\C#\Week5\OOPPrinciples\obj\Debug\net10.0\ref\OOPPrinciples.dll
